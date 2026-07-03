@@ -1,25 +1,22 @@
 import React from 'react';
 import logo from './logo.svg';
 import './App.css';
+import ARScanner from './ARScanner';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import ArVideo from "./ArVideo";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <div className="min-h-screen bg-cream flex flex-col">
+        <main className="flex-1">
+          <Routes>
+            <Route path="/" element={<ARScanner onClose={() => {}} />} />
+            <Route path="/ar-video/:id" element={<ArVideo />} />
+          </Routes>
+        </main>
+      </div>
+    </BrowserRouter>
   );
 }
 
