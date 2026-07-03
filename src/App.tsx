@@ -1,5 +1,3 @@
-import React from 'react';
-import logo from './logo.svg';
 import './App.css';
 import ARScanner from './ARScanner';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
